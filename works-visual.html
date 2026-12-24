@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>视觉设计 | Visual Design</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+    <style>
+        body { overflow-y: auto; height: auto; padding: 4rem 2rem; display: block; }
+        .works-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem; max-width: 1200px; margin: 0 auto; }
+        .work-item { position: relative; aspect-ratio: 4/5; background: #eee; overflow: hidden; cursor: pointer; transition: transform 0.4s ease; border-radius: 8px; }
+        .work-item:hover { transform: translateY(-10px); }
+        .work-info { position: absolute; bottom: 0; left: 0; right: 0; padding: 2rem; background: linear-gradient(transparent, rgba(0,0,0,0.7)); color: #fff; transform: translateY(100%); transition: transform 0.4s ease; }
+        .work-item:hover .work-info { transform: translateY(0); }
+        .back-link { position: fixed; top: 2rem; left: 2rem; z-index: 100; text-decoration: none; color: #333; font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; }
+        .section-title { text-align: center; margin-bottom: 4rem; font-family: var(--font-serif); font-size: 2.5rem; opacity: 0.8; }
+        .fade-in { animation: fadeIn 1s ease forwards; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="fade-in">
+    <a href="index.html?skipIntro=1" class="back-link">← Back Home</a>
+    <h1 class="section-title">视觉影像</h1>
+    <div class="works-grid">
+        <div class="work-item">
+            <img src="Aa12-19-007-0002-1.jpg" alt="视觉作品 01" style="width: 100%; height: 100%; object-fit: cover;">
+            <div class="work-info">
+                <h3>时空碎片 01</h3>
+                <p>光影交织下的城市脉络，记录那些被遗忘的瞬间。</p>
+            </div>
+        </div>
+        <div class="work-item">
+            <img src="Aa12-19-007-0002-2.jpg" alt="视觉作品 02" style="width: 100%; height: 100%; object-fit: cover;">
+            <div class="work-info">
+                <h3>静止的流动 02</h3>
+                <p>探索自然与建筑的平衡，捕捉永恒与瞬间的重叠。</p>
+            </div>
+        </div>
+        <div class="work-item">
+            <img src="Aa12-19-007-0002-3.jpg" alt="视觉作品 03" style="width: 100%; height: 100%; object-fit: cover;">
+            <div class="work-info">
+                <h3>情绪底片 03</h3>
+                <p>用镜头对话灵魂，在色彩与构图中寻找情感的共鸣。</p>
+            </div>
+        </div>
+        <div class="work-item">
+            <img src="IMG_9941.PNG" alt="品牌视觉" style="width: 100%; height: 100%; object-fit: cover;">
+            <div class="work-info">
+                <h3>纳爱斯清新口腔系列</h3>
+                <p>清新口语，护龈如春。通过清透的视觉色彩传递品牌健康理念。</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>品牌策略 | Brand Strategy</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+    <style>
+        body { overflow-y: auto; height: auto; padding: 4rem 2rem; display: block; }
+        .works-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(400px, 1fr)); gap: 2rem; max-width: 1200px; margin: 0 auto; }
+        .work-item { position: relative; background: #fff; border: 1px solid #eee; overflow: hidden; cursor: pointer; transition: all 0.4s ease; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.05); }
+        .work-item:hover { transform: translateY(-10px); box-shadow: 0 10px 40px rgba(0,0,0,0.1); }
+        .work-item h3 { font-family: var(--font-serif); font-size: 1.2rem; margin-bottom: 1rem; color: #333; }
+        .work-item p { font-size: 0.8rem; color: #666; margin-bottom: 1.5rem; line-height: 1.6; }
+        .pdf-link { display: inline-block; font-size: 0.7rem; color: var(--pink); border: 1px solid var(--pink); padding: 0.5rem 1rem; text-decoration: none; transition: all 0.3s; text-transform: uppercase; letter-spacing: 1px; }
+        .pdf-link:hover { background: var(--pink); color: #fff; }
+        .back-link { position: fixed; top: 2rem; left: 2rem; z-index: 100; text-decoration: none; color: #333; font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; }
+        .section-title { text-align: center; margin-bottom: 4rem; font-family: var(--font-serif); font-size: 2.5rem; opacity: 0.8; }
+    </style>
+</head>
+<body class="fade-in">
+    <a href="index.html?skipIntro=1" class="back-link">← Back Home</a>
+    <h1 class="section-title">品牌策略</h1>
+    <div class="works-grid">
+        <div class="work-item">
+            <h3>战略洞察与竞争分析</h3>
+            <p>基于宏观环境与微观数据的商业决策支持。</p>
+            <a href="风云A8竞品分析Q4-240222.pdf" target="_blank" class="pdf-link">查看策略 PDF</a>
+        </div>
+    </div>
+</body>
+</html>

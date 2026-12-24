@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>联系我 | Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+    <style>
+        body { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; }
+        .contact-card { text-align: center; }
+        .back-link { position: fixed; top: 2rem; left: 2rem; text-decoration: none; color: #333; font-size: 0.8rem; letter-spacing: 2px; }
+        h1 { font-family: var(--font-serif); margin-bottom: 2rem; font-size: 2.5rem; }
+        .social-links { display: flex; gap: 2rem; justify-content: center; margin-top: 2rem; }
+        .social-links a { color: #333; text-decoration: none; font-size: 0.9rem; border-bottom: 1px solid #ddd; padding-bottom: 5px; transition: all 0.3s; }
+        .social-links a:hover { color: #FF4D4D; border-color: #FF4D4D; }
+    </style>
+</head>
+<body class="fade-in">
+    <a href="index.html?skipIntro=1" class="back-link">← Back Home</a>
+    <div class="contact-card">
+        <h1>保持联系</h1>
+        <p>如果你有任何想法，或者只是想打个招呼：</p>
+        <div class="social-links">
+            <a href="#">EMAIL</a>
+            <a href="#">INSTAGRAM</a>
+            <a href="#">BEHANCE</a>
+            <a href="#">GITHUB</a>
+        </div>
+    </div>
+</body>
+</html>

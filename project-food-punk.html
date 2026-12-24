@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Punk | Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+    <style>
+        body { overflow-y: auto; height: auto; padding: 4rem 2rem; display: block; }
+        .project-wrap { max-width: 920px; margin: 0 auto; }
+        .project-card {
+            background: rgba(255, 255, 255, 0.82);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            border-radius: 24px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+            padding: 2.5rem;
+        }
+        h1 { font-family: var(--font-serif); font-size: 2.5rem; margin-bottom: 1rem; color: #222; }
+        p { color: #666; line-height: 1.8; margin-bottom: 1rem; max-width: 760px; }
+        .link-row { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
+        .project-link {
+            display: inline-block;
+            padding: 0.85rem 1.3rem;
+            border-radius: 999px;
+            text-decoration: none;
+            border: 1px solid rgba(82, 71, 76, 0.14);
+            background: rgba(255, 255, 255, 0.75);
+            color: rgba(70, 60, 64, 0.92);
+            font-size: 0.78rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: all 0.25s ease;
+        }
+        .project-link:hover {
+            background: rgba(246, 119, 145, 0.14);
+            border-color: rgba(246, 119, 145, 0.3);
+        }
+        .back-link { position: fixed; top: 2rem; left: 2rem; z-index: 100; text-decoration: none; color: #333; font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; }
+    </style>
+</head>
+<body class="fade-in">
+    <a href="index.html?skipIntro=1" class="back-link">← Back Home</a>
+    <main class="project-wrap">
+        <section class="project-card">
+            <h1>Food Punk</h1>
+            <p>Food Punk is a speculative world-building project that expands from communication strategy into an interactive web experience. The project explores a dystopian food system controlled by the Council, where flavor becomes resistance and survival is constantly redefined.</p>
+            <p>The website extends the narrative through character files, world settings, and layered storytelling, while the deck captures the broader communication proposal behind the concept.</p>
+            <div class="link-row">
+                <a class="project-link" href="https://margaret7146.github.io/food_punk_web/" target="_blank" rel="noopener noreferrer">Open Website</a>
+                <a class="project-link" href="Group9Deck.pdf" target="_blank" rel="noopener noreferrer">Open Deck</a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
